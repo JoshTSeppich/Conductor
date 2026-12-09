@@ -20,7 +20,7 @@
     "dispatch-core": "workspace:*",
     "ink": "^7.0.1",
     "react": "^19.2.5",
-    "ws": "^8.0.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@types/react": "^19.2.14",
